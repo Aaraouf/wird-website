@@ -8,6 +8,7 @@ Support: hello@wirdwellness.app
 
 - [Overview](https://www.wirdwellness.app/): what Wird is, the tree, prayer times, the Quran reader, privacy, plans
 - [Start](https://www.wirdwellness.app/start/): the short version, with questions and answers
+- [Wird Kids](https://www.wirdwellness.app/kids/): the companion app for children aged 5 to 10: prayer stars, the short surahs, the prophets' stories told without drawing any prophet, and a tree that never dies; no child accounts, no ads; $3.99 a month or $29.99 a year on its own (7-day free trial), included in Wird Family
 - [Plans](https://www.wirdwellness.app/learn/plans/): what is free, what Wird Plus and Wird Family add, and what they cost
 - [Coming back to prayer](https://www.wirdwellness.app/guides/getting-back-into-prayer-after-years-away/): a short, gentle guide for anyone returning after time away
 - [Support](https://www.wirdwellness.app/support/): prayer times, reminders, widgets, account and data, plans and payments
@@ -16,7 +17,7 @@ Support: hello@wirdwellness.app
 
 ## Facts
 
-- Prices (US dollars, the App Store shows local currency): Wird Plus $4.99 a month, $39.99 a year, or $49.99 once. Wird Family $6.99 a month or $59.99 a year, with a 14-day free trial. Wird Family, forever: $149.99 once, sold only from Ramadan to Eid 2027.
+- Prices (US dollars, the App Store shows local currency): Wird Plus $4.99 a month, $39.99 a year, or $49.99 once. Wird Family $6.99 a month or $59.99 a year, with a 14-day free trial. Wird Family, forever: $149.99 once, sold only from Ramadan to Eid 2027. Wird Kids on its own: $3.99 a month or $29.99 a year, with a 7-day free trial (included in Wird Family).
 - Nothing is taken away if you stop paying; every prayer, page and journal entry stays readable and exportable.
 - No ads on any plan. No third-party analytics or tracking. No account needed.
 - The Quran text is the Tanzil Uthmani text; translations come from QuranEnc; hadith are cited from Sahih al-Bukhari and Sahih Muslim by reference. Wird does not issue religious rulings.

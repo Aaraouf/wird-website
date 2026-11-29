@@ -1184,3 +1184,8 @@ a:hover { text-decoration-thickness: 2px; }
   .nav__links a, .plans li, .lift::after { transition: none; }
   .nav__links a:active, .footer__links a:active { transform: none; }
 }
+
+/* Wird Kids iPad screenshots */
+.ipad-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 40px 0 0; padding: 0; list-style: none; }
+.ipad-shots img { width: 100%; height: auto; border-radius: 22px; border: 6px solid #1b2638; background: #fbf7f0; box-shadow: 0 12px 32px rgba(0,0,0,.18); }
+.ipad-shots figcaption { margin-top: 12px; font-size: 0.875rem; color: var(--ink-secondary); text-align: center; }
